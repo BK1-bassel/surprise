@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>OUR ANIVERSARY WEBSIITE!!! 💕💕💕</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap');
+
+    body {
+      background-color: #ff00ff;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ctext y='30' font-size='28'%3E💗%3C/text%3E%3C/svg%3E");
+      font-family: 'Comic Neue', 'Comic Sans MS', cursive;
+      margin: 0;
+      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Ctext y='28' font-size='28'%3E💘%3C/text%3E%3C/svg%3E"), auto;
+      overflow-x: hidden;
+    }
+
+    marquee {
+      background: yellow;
+      color: red;
+      font-size: 28px;
+      font-weight: bold;
+      border: 4px dashed blue;
+      padding: 6px 0;
+    }
+
+    #main-table {
+      width: 95%;
+      margin: 10px auto;
+      border: 6px ridge #ff0000;
+      background: #fffacd;
+      padding: 10px;
+    }
+
+    h1 {
+      font-size: 48px;
+      color: red;
+      text-align: center;
+      text-shadow: 3px 3px 0 blue, -2px -2px 0 green;
+      animation: wobble 0.4s infinite;
+      margin: 0;
+    }
+    h2 {
+      font-size: 26px;
+      color: purple;
+      text-align: center;
+      text-decoration: underline overline;
+    }
+
+    @keyframes wobble {
+      0%   { transform: rotate(-2deg) scale(1.02); }
+      50%  { transform: rotate(2deg)  scale(0.98); }
+      100% { transform: rotate(-2deg) scale(1.02); }
+    }
+
+    .rainbow {
+      background: linear-gradient(90deg,red,orange,yellow,green,blue,violet);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-size: 36px;
+      font-weight: bold;
+      text-align: center;
+      animation: shift 1s linear infinite;
+      background-size: 200%;
+    }
+    @keyframes shift { to { background-position: 200%; } }
+
+    .blink {
+      animation: blink 0.6s step-start infinite;
+      color: red;
+      font-size: 22px;
+      text-align: center;
+      display: block;
+    }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    .photo-box {
+      border: 5px dotted red;
+      background: #ffccff;
+      padding: 10px;
+      text-align: center;
+      width: 200px;
+      float: left;
+      margin: 10px;
+      transform: rotate(-4deg);
+    }
+    .photo-box2 {
+      border: 5px dotted blue;
+      background: #ccffff;
+      padding: 10px;
+      text-align: center;
+      width: 200px;
+      float: right;
+      margin: 10px;
+      transform: rotate(3deg);
+    }
+    .photo-placeholder {
+      width: 180px;
+      height: 150px;
+      background: repeating-linear-gradient(45deg,#ff99cc,#ff99cc 10px,#ffccee 10px,#ffccee 20px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+      border: 3px solid #cc0066;
+    }
+
+    .counter-box {
+      background: black;
+      color: lime;
+      font-family: 'Courier New', monospace;
+      font-size: 20px;
+      border: 4px solid lime;
+      padding: 12px 20px;
+      text-align: center;
+      width: fit-content;
+      margin: 10px auto;
+      box-shadow: 0 0 18px lime;
+    }
+
+    .story-box {
+      background: #fff0f5;
+      border: 4px double purple;
+      padding: 14px;
+      margin: 12px 4px;
+      font-size: 17px;
+      color: #330033;
+      line-height: 1.8;
+      clear: both;
+    }
+
+    .hit-counter {
+      text-align: center;
+      font-size: 13px;
+      color: #555;
+      margin-top: 4px;
+    }
+    .hit-counter img-fake {
+      display: inline-block;
+      background: #000;
+      color: #0f0;
+      font-family: monospace;
+      font-size: 16px;
+      padding: 2px 8px;
+      border: 2px inset #888;
+      letter-spacing: 4px;
+    }
+
+    .music-note {
+      position: fixed;
+      font-size: 28px;
+      animation: float linear infinite;
+      pointer-events: none;
+      opacity: 0.7;
+    }
+    @keyframes float {
+      0%   { transform: translateY(100vh) rotate(0deg);   opacity: 0.7; }
+      100% { transform: translateY(-10vh)  rotate(360deg); opacity: 0; }
+    }
+
+    .spinning-heart {
+      display: inline-block;
+      animation: spin 1s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    table.layout { width: 100%; border-collapse: collapse; }
+    td.left-col  { width: 200px; vertical-align: top; padding: 6px; }
+    td.main-col  { vertical-align: top; padding: 6px; }
+
+    .sidebar {
+      background: #ffe4e1;
+      border: 3px ridge #ff69b4;
+      padding: 8px;
+      font-size: 13px;
+      text-align: center;
+    }
+    .sidebar p { margin: 6px 0; }
+
+    .guestbook {
+      background: #fffff0;
+      border: 3px solid orange;
+      padding: 10px;
+      margin-top: 10px;
+      font-size: 13px;
+    }
+    .guestbook input, .guestbook textarea {
+      width: 90%;
+      font-family: 'Comic Neue', cursive;
+      border: 2px inset #aaa;
+      background: #fffacd;
+      font-size: 13px;
+      display: block;
+      margin: 4px auto;
+    }
+    .guestbook button {
+      background: red;
+      color: white;
+      font-family: 'Comic Neue', cursive;
+      font-size: 14px;
+      border: 3px outset #cc0000;
+      cursor: pointer;
+      padding: 4px 14px;
+      display: block;
+      margin: 6px auto;
+    }
+
+    footer {
+      text-align: center;
+      background: #cc00cc;
+      color: white;
+      padding: 10px;
+      font-size: 13px;
+      margin-top: 10px;
+      border-top: 4px dashed yellow;
+    }
+
+    .under-construction {
+      text-align: center;
+      font-size: 14px;
+      color: red;
+      font-weight: bold;
+    }
+
+    #popup {
+      position: fixed;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      background: yellow;
+      border: 5px solid red;
+      padding: 20px 30px;
+      z-index: 9999;
+      text-align: center;
+      font-size: 20px;
+      box-shadow: 6px 6px 0 black;
+      max-width: 320px;
+    }
+    #popup button {
+      background: red;
+      color: white;
+      border: 3px outset #880000;
+      font-family: 'Comic Neue', cursive;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+      padding: 4px 16px;
+    }
+    #overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+      z-index: 9998;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Popup -->
+  <div id="overlay"></div>
+  <div id="popup">
+    ⚠️ WARNING ⚠️<br><br>
+    This site contains <b>EXTREME LOVE</b> content!!<br>
+    Are you sure you are ready??<br><br>
+    <button onclick="document.getElementById('popup').remove(); document.getElementById('overlay').remove();">YES I AM READY 💕</button>
+  </div>
+
+  <!-- Floating music notes -->
+  <div class="music-note" style="left:5%;  animation-duration:4s; animation-delay:0s;">🎵</div>
+  <div class="music-note" style="left:20%; animation-duration:5s; animation-delay:1s;">🎶</div>
+  <div class="music-note" style="left:40%; animation-duration:3.5s; animation-delay:0.5s;">🎵</div>
+  <div class="music-note" style="left:65%; animation-duration:6s; animation-delay:2s;">🎶</div>
+  <div class="music-note" style="left:85%; animation-duration:4.5s; animation-delay:1.5s;">🎵</div>
+
+  <marquee scrollamount="8">💖 HAPPY ANNIVERSARY MY LOVE !! 💖 &nbsp;&nbsp;&nbsp; YOU ARE MY WORLD 🌍 &nbsp;&nbsp;&nbsp; I LOVE YOU SOOOO MUCH !! 💖 &nbsp;&nbsp;&nbsp; HAPPY ANNIVERSARY !! 💕💕💕</marquee>
+
+  <div id="main-table">
+    <h1>💗 OUR ANIVERSARY 💗</h1>
+    <div class="rainbow">~*~ 2 Years of LOVE ~*~</div>
+    <span class="blink">⭐ CLICK THE STARS TO MAKE A WISH ⭐</span>
+
+    <br>
+
+    <table class="layout">
+      <tr>
+        <td class="left-col">
+          <div class="sidebar">
+            <b>💌 ABOUT US 💌</b>
+            <p>👦 Him: The Best BF Ever!!</p>
+            <p>👧 Her: My Princess 👸</p>
+            <p>📅 Since: 30/05/2023</p>
+            <p>❤️ Status: IN LUV !!</p>
+            <hr style="border-color:pink">
+            <b>🌟 OUR SONG 🌟</b>
+            <p>🎵 Those Eyes 🎵</p>
+            <p><i>(plays in my head 24/7)</i></p>
+            <hr style="border-color:pink">
+            <b>📊 LUV METER</b><br>
+            <div style="background:#eee;border:2px solid red;height:20px;margin:4px 0;">
+              <div style="background:red;width:100%;height:100%;animation:pulse 0.5s infinite alternate;"></div>
+            </div>
+            <span style="color:red;font-weight:bold;">100% FULL !!!</span>
+            <style>@keyframes pulse{to{opacity:0.5}}</style>
+            <hr style="border-color:pink">
+            <div class="guestbook">
+              <b>📝 SIGN MY GUESTBOOK</b><br>
+              <input type="text" placeholder="ur name">
+              <textarea rows="3" placeholder="leave a msg!!"></textarea>
+              <button onclick="alert('Thank u 4 signing!!! 💕')">SIGN!!</button>
+            </div>
+          </div>
+        </td>
+
+        <td class="main-col">
+
+          <h2><span class="spinning-heart">💖</span> OUR TIMER <span class="spinning-heart">💖</span></h2>
+          <div class="counter-box">
+            ⏱ TOGETHER FOR:<br>
+            <span id="yrs">0</span> YRS &nbsp;
+            <span id="mos">0</span> MOS &nbsp;
+            <span id="dys">0</span> DYS<br>
+            <span id="hrs">0</span> HRS &nbsp;
+            <span id="mns">0</span> MIN &nbsp;
+            <span id="scs">0</span> SEC
+          </div>
+
+          <div style="overflow:hidden;">
+            <div class="photo-box">
+              <div class="photo-placeholder">📷</div>
+              <p style="margin:4px 0;font-size:13px;color:red;">our frist foto!!</p>
+            </div>
+            <div class="photo-box2">
+              <div class="photo-placeholder">💑</div>
+              <p style="margin:4px 0;font-size:13px;color:blue;">so romantic !!</p>
+            </div>
+          </div>
+
+          <div class="story-box">
+            <h2 style="margin:0 0 8px;">📖 OUR STORY (chapter won) 📖</h2>
+            It all started on <b>April 28, 2021</b>... the day I first saw u and I was like WOW 😍😍😍<br>
+            Then on <b>May 30, 2023</b> we OFFICALLY became bf & gf !!!! 🥳🥳<br>
+            U are my best freind AND my gf witch is CRAZY !!<br>
+            <br>
+            <b style="color:red;">FUN FACTS about us:</b><br>
+            ✅ We walked in the rain LIKE A MOVIE 🎬<br>
+            ✅ Our song is "Those Eyes" 🎵<br>
+            ✅ We took our frist pic together on dec 30 💖<br>
+            ✅ I told u i liked u on jan 1 and FREAKED OUT 😂<br>
+            <br>
+            <center><b style="color:purple;font-size:20px;">U COMPLETE ME !!! 💘</b></center>
+          </div>
+
+          <div class="under-construction">
+            🚧 THIS PAGE IS UNDER CONSTRUCTION 🚧<br>
+            <span style="font-size:12px;">(more chapters coming soon plz check back !!) </span>
+          </div>
+
+          <br>
+          <div class="hit-counter">
+            visitors: <img-fake>0000069</img-fake><br>
+            <span style="font-size:11px;">u r visitor #69 wow lucky !!</span>
+          </div>
+
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <marquee scrollamount="3" direction="right" style="background:#00ffff;color:#ff00ff;font-size:16px;border:3px dashed red;">
+    ~*~ made with Microsoft FrontPage 2003 ~*~ &nbsp;&nbsp; best viewed in Internet Explorer 800x600 ~*~ &nbsp;&nbsp; NO COPYING OR I WILL REPORT U ~*~
+  </marquee>
+
+  <footer>
+    &copy; 2025 OurLoveWebsite.geocities.com &nbsp;|&nbsp; Made by: THE BEST BOYFRIEND EVER &nbsp;|&nbsp;
+    <span style="color:yellow;">Happy Anniversary Baby 💖</span><br>
+    <span style="font-size:11px;">(best viewed in 800x600 resolution with Internet Explorer 6)</span>
+  </footer>
+
+  <script>
+    const START = new Date('2023-05-30T00:00:00');
+    function tick() {
+      const now = new Date();
+      let y = now.getFullYear() - START.getFullYear();
+      let mo = now.getMonth() - START.getMonth();
+      let d = now.getDate() - START.getDate();
+      if (d  < 0) { mo--; d  += new Date(now.getFullYear(), now.getMonth(), 0).getDate(); }
+      if (mo < 0) { y--;  mo += 12; }
+      document.getElementById('yrs').textContent = y;
+      document.getElementById('mos').textContent = mo;
+      document.getElementById('dys').textContent = d;
+      document.getElementById('hrs').textContent = now.getHours();
+      document.getElementById('mns').textContent = now.getMinutes();
+      document.getElementById('scs').textContent = now.getSeconds();
+    }
+    tick(); setInterval(tick, 1000);
+
+    // Stars click wish
+    document.addEventListener('click', function(e) {
+      if (Math.random() < 0.3) {
+        const msgs = [
+          "wish granted!! 🌟", "omg a star!! ⭐", "ur so lucky!! 💫", "make a wish!! 🌠"
+        ];
+        alert(msgs[Math.floor(Math.random() * msgs.length)]);
+      }
+    });
+  </script>
+</body>
+</html>
